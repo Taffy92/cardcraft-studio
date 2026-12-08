@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CardCraft Studio — Markdown to Viral Carousels, Xiaohongshu Cards &amp; LinkedIn PDFs</title>
+  <meta name="description" content="Turn Markdown notes, code blocks, and product screenshots into 4K Xiaohongshu 3:4 cards, LinkedIn 4:5 PDF carousels, and X 16:9 launch graphics — 100% locally in your browser." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="favicon.svg" alt="" width="28" height="28" />
+      <div>
+        <strong>CardCraft Studio</strong>
+        <span class="sub">100% Local Markdown → Carousel &amp; Mockup Studio</span>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span id="pro-status-badge" class="status-pill">FREE TIER</span>
+      <button type="button" id="open-pro-modal-btn" class="btn-pro">Unlock Pro ($9 / ¥29)</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left Panel: Markdown & Controls -->
+    <section class="editor-pane">
+      <div class="panel-section">
+        <div class="section-label">1. Starter Templates (一键套用爆款模板)</div>
+        <div id="template-row" class="template-row"></div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-label">2. Write Markdown (用 <code>---</code> 分页，<code>[TAG: 标签]</code> 加角标)</div>
+        <textarea id="md-editor" spellcheck="false" rows="14"></textarea>
+      </div>
+
+      <div class="panel-section two-col">
+        <label class="field">
+          <span>Aspect Ratio / 平台尺寸</span>
+          <select id="format-select"></select>
+        </label>
+        <label class="field">
+          <span>Brand Handle / 底部署名</span>
+          <input id="brand-input" type="text" value="@YourHandle" placeholder="@YourHandle" />
+        </label>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-label">3. Theme (6 Free + 6 Pro Designer Themes)</div>
+        <div id="theme-grid" class="theme-grid"></div>
+      </div>
+
+      <div class="panel-section">
+        <div class="section-label">4. Optional Screenshot Mockup (自动套上 macOS 窗口相框)</div>
+        <div class="upload-row">
+          <input id="screenshot-input" type="file" accept="image/*" />
+          <button type="button" id="clear-screenshot-btn" class="btn-ghost" hidden>Remove Image</button>
+        </div>
+      </div>
+
+      <div class="panel-section pro-toggles">
+        <label class="check-label">
+          <input type="checkbox" id="hd4k-toggle" disabled />
+          <span>4K Ultra-HD Export (2x DPR) <span class="pro-tag">PRO</span></span>
+        </label>
+        <label class="check-label">
+          <input type="checkbox" id="watermark-toggle" disabled />
+          <span>Remove Footer Watermark <span class="pro-tag">PRO</span></span>
+        </label>
+      </div>
+    </section>
+
+    <!-- Right Panel: Live Canvas Preview & Export -->
+    <section class="preview-pane">
+      <div class="preview-toolbar">
+        <div id="slide-tabs" class="slide-tabs"></div>
+        <span id="preview-meta" class="preview-meta"></span>
+      </div>
+
+      <div class="canvas-stage">
+        <canvas id="preview-canvas"></canvas>
+      </div>
+
+      <div class="export-bar">
+        <button type="button" id="export-png-btn" class="btn-primary">Download Slide PNG</button>
+        <button type="button" id="export-all-png-btn" class="btn-secondary">Download All Slides (PNG)</button>
+        <button type="button" id="export-pdf-btn" class="btn-secondary">Export Multi-Page PDF (LinkedIn)</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pro Upgrade Modal -->
+  <dialog id="pro-modal" class="pro-modal">
+    <div class="modal-head">
+      <h2>Unlock CardCraft Studio Pro</h2>
+      <button type="button" id="close-pro-modal-btn" class="btn-ghost">✕</button>
+    </div>
+    <p class="modal-lead">
+      One-time lifetime unlock (<strong>$9 USD / ¥29 RMB</strong>) — zero subscription, works 100% offline in your browser forever.
+    </p>
+    <ul class="pro-perks">
+      <li>✓ <strong>6 Exclusive Pro Themes</strong> (Midnight Gold, Tokyo Cyber, Hacker Terminal, Nordic Ocean, Vogue Rose, Monochrome Ink)</li>
+      <li>✓ <strong>4K Ultra-HD Export (2x DPR)</strong> for razor-sharp Xiaohongshu &amp; Product Hunt visuals</li>
+      <li>✓ <strong>Zero Watermark</strong> — clean custom brand footer on every slide</li>
+      <li>✓ <strong>Commercial Use Rights</strong> for client work, newsletters, and agencies</li>
+    </ul>
+
+    <form id="activate-pro-form" class="key-form">
+      <label for="pro-key-input"><strong>Already have a Pro License Key?</strong></label>
+      <div class="key-row">
+        <input id="pro-key-input" type="text" placeholder="CCPRO-XXXX-XXXX-XXXX" required />
+        <button type="submit" class="btn-primary">Activate Pro</button>
+      </div>
+      <p id="pro-key-msg" class="key-msg" role="status"></p>
+    </form>
+
+    <div class="modal-footer-note">
+      Need a license key or the full commercial source code bundle? Visit our GitHub repo:
+      <a href="https://github.com/Taffy92/cardcraft-studio" target="_blank" rel="noopener">github.com/Taffy92/cardcraft-studio ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>
