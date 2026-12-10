@@ -101,36 +101,53 @@
   <!-- Pro Upgrade Modal -->
   <dialog id="pro-modal" class="pro-modal">
     <div class="modal-head">
-      <h2>Unlock CardCraft Studio Pro</h2>
+      <h2>解锁 CardCraft Studio Pro · 永久买断</h2>
       <button type="button" id="close-pro-modal-btn" class="btn-ghost">✕</button>
     </div>
     <p class="modal-lead">
-      One-time lifetime unlock (<strong>$9 USD / ¥29 RMB</strong>) — zero subscription, works 100% offline in your browser forever.
+      一次性买断 <strong>¥29 RMB（$9 USD）</strong> — 零订阅月费，100% 浏览器本地离线验证，永久有效。
     </p>
     <ul class="pro-perks">
-      <li>✓ <strong>6 Exclusive Pro Themes</strong> (Midnight Gold, Tokyo Cyber, Hacker Terminal, Nordic Ocean, Vogue Rose, Monochrome Ink)</li>
-      <li>✓ <strong>4K Ultra-HD Export (2x DPR)</strong> for razor-sharp Xiaohongshu &amp; Product Hunt visuals</li>
-      <li>✓ <strong>Zero Watermark</strong> — clean custom brand footer on every slide</li>
-      <li>✓ <strong>Commercial Use Rights</strong> for client work, newsletters, and agencies</li>
+      <li>✓ <strong>解锁全部 6 套 Pro 设计师主题</strong>（黑金 Midnight Gold / 赛博 / 极客终端 / 北欧深海 / 杂志玫瑰 / 水墨）</li>
+      <li>✓ <strong>4K 超清无损导出（2x DPR）</strong>，小红书 3:4 与 LinkedIn 4:5 PDF 锐利不糊</li>
+      <li>✓ <strong>彻底去除底部水印</strong>，支持自定义专属品牌/账号署名</li>
+      <li>✓ <strong>完整商用授权</strong>，可用于自媒体矩阵、客户交付与工作室接单</li>
     </ul>
 
-    <div style="margin: 14px 0 18px;">
-      <a href="https://xtfuser.gumroad.com/l/broklj" target="_blank" rel="noopener" class="btn-pro" style="display:inline-flex;width:100%;justify-content:center;text-decoration:none;padding:12px 18px;font-size:0.98rem;">
-        Buy Pro Lifetime Key on Gumroad ($9) ↗
+    <div class="qr-pay-box">
+      <div class="qr-pay-head">
+        <strong>方式一：微信 / 支付宝扫码直购（¥29 永久有效）</strong>
+        <span class="qr-badge-fast">免注册 · 零手续费</span>
+      </div>
+      <div class="qr-grid">
+        <figure class="qr-card qr-wechat">
+          <img src="assets/pay-wechat.jpg" alt="微信支付收款码 ¥29" loading="lazy" />
+          <figcaption>微信扫一扫 · 支付 <strong>¥29</strong></figcaption>
+        </figure>
+        <figure class="qr-card qr-alipay">
+          <img src="assets/pay-alipay.jpg" alt="支付宝收款码 ¥29" loading="lazy" />
+          <figcaption>支付宝扫一扫 · 支付 <strong>¥29</strong></figcaption>
+        </figure>
+      </div>
+      <div class="qr-steps">
+        <strong>付款后 1 步领取永久激活码：</strong>扫码支付 ¥29（建议在付款备注里写上你的邮箱），然后点击下方按钮或直接发邮件到 <code>xtf116622@gmail.com</code>（附上付款截图或支付时间），即可收到专属 <code>CCPRO-</code> 永久激活码！
+      </div>
+      <a class="btn-pro qr-mail-btn" href="mailto:xtf116622@gmail.com?subject=%5BCardCraft%20Pro%5D%20%E5%B7%B2%E4%BB%98%E6%AC%BE%C2%A529%E9%A2%86%E5%8F%96%E6%B0%B8%E4%B9%85%E6%BF%80%E6%B4%BB%E7%A0%81&body=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E5%B7%B2%E6%89%AB%E7%A0%81%E6%94%AF%E4%BB%98%20%C2%A529%20%E8%B4%AD%E4%B9%B0%20CardCraft%20Studio%20Pro%E3%80%82%0A%0A%E6%94%AF%E4%BB%98%E6%96%B9%E5%BC%8F%EF%BC%88%E5%BE%AE%E4%BF%A1%2F%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%89%EF%BC%9A%0A%E6%94%AF%E4%BB%98%E6%97%B6%E9%97%B4%EF%BC%9A%0A%E8%AF%B7%E5%9B%9E%E5%A4%8D%E6%B0%B8%E4%B9%85%E6%BF%80%E6%B4%BB%E7%A0%81%EF%BC%8C%E8%B0%A2%E8%B0%A2%EF%BC%81">
+        已扫码付款？点此一键发邮件领激活码 ✉
       </a>
     </div>
 
     <form id="activate-pro-form" class="key-form">
-      <label for="pro-key-input"><strong>Already have a Pro License Key?</strong></label>
+      <label for="pro-key-input"><strong>已有 Pro 激活码？直接粘贴解锁（Already have a key?）</strong></label>
       <div class="key-row">
         <input id="pro-key-input" type="text" placeholder="CCPRO-XXXX-XXXX-XXXX" required />
-        <button type="submit" class="btn-primary">Activate Pro</button>
+        <button type="submit" class="btn-primary">立即激活 / Activate</button>
       </div>
       <p id="pro-key-msg" class="key-msg" role="status"></p>
     </form>
 
     <div class="modal-footer-note">
-      Need a license key or the full commercial source code bundle? Visit our GitHub repo:
+      需要完整前端商用源码包（¥99）或企业定制？发邮件至 <a href="mailto:xtf116622@gmail.com">xtf116622@gmail.com</a> 或查看仓库：
       <a href="https://github.com/Taffy92/cardcraft-studio" target="_blank" rel="noopener">github.com/Taffy92/cardcraft-studio ↗</a>
     </div>
   </dialog>

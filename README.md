@@ -3,7 +3,7 @@
 Turn Markdown notes, code blocks, and product screenshots into **4K Xiaohongshu 3:4 cards, LinkedIn 4:5 multi-page PDF carousels, Instagram 1:1 posts, and X / Product Hunt 16:9 launch graphics** — 100% locally in your browser with zero server backend.
 
 - **Live Web App:** https://taffy92.github.io/cardcraft-studio/
-- **Get Pro Lifetime License ($9):** https://xtfuser.gumroad.com/l/broklj
+- **Pro Lifetime Unlock (¥29 / $9):** Built-in WeChat Pay & Alipay direct checkout inside the app's "Unlock Pro" modal
 
 ## Features
 - **Instant Markdown → Multi-Slide Pagination:** Separate slides with `---`, add eyebrow pills with `[TAG: ...]`, and drop in `#` headings, `>` callout quotes, lists, and macOS-framed code blocks.
